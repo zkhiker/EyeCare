@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <PreferenceCategory
+        android:title="距离设置"
+        app:iconSpaceReserved="false">
+
+        <SeekBarPreference
+            android:key="warning_distance"
+            android:title="警告距离"
+            android:summary="当距离小于此值时发出警告"
+            android:max="50"
+            android:defaultValue="30"
+            app:showSeekBarValue="true" />
+
+        <SwitchPreferenceCompat
+            android:key="enable_distance_warning"
+            android:title="启用距离警告"
+            android:summary="当距离过近时发出警告"
+            android:defaultValue="true" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:title="时间设置"
+        app:iconSpaceReserved="false">
+
+        <SeekBarPreference
+            android:key="break_interval"
+            android:title="休息提醒间隔"
+            android:summary="每隔多少分钟提醒休息"
+            android:max="60"
+            android:defaultValue="30"
+            app:showSeekBarValue="true" />
+
+        <SeekBarPreference
+            android:key="break_duration"
+            android:title="休息时长"
+            android:summary="每次休息的时长（分钟）"
+            android:max="30"
+            android:defaultValue="5"
+            app:showSeekBarValue="true" />
+
+        <SwitchPreferenceCompat
+            android:key="enable_break_reminder"
+            android:title="启用休息提醒"
+            android:summary="到达设定时间后提醒休息"
+            android:defaultValue="true" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:title="通知设置"
+        app:iconSpaceReserved="false">
+
+        <SwitchPreferenceCompat
+            android:key="enable_notifications"
+            android:title="启用通知"
+            android:summary="显示距离警告和休息提醒通知"
+            android:defaultValue="true" />
+
+        <ListPreference
+            android:key="notification_priority"
+            android:title="通知优先级"
+            android:summary="设置通知的显示优先级"
+            android:entries="@array/notification_priorities"
+            android:entryValues="@array/notification_priority_values"
+            android:defaultValue="high" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:title="数据设置"
+        app:iconSpaceReserved="false">
+
+        <SwitchPreferenceCompat
+            android:key="enable_usage_stats"
+            android:title="启用使用统计"
+            android:summary="记录设备使用时间统计"
+            android:defaultValue="true" />
+
+        <Preference
+            android:key="clear_stats"
+            android:title="清除统计数据"
+            android:summary="清除所有使用时间统计数据" />
+    </PreferenceCategory>
+
+</PreferenceScreen> 

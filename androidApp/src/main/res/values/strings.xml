@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Eye Care</string>
+    <string name="distance_warning">Please maintain a safe distance from the screen</string>
+    <string name="time_warning">Take a break! You\'ve been using the device for a while</string>
+    <string name="start_monitoring">Start Monitoring</string>
+    <string name="stop_monitoring">Stop Monitoring</string>
+    <string name="current_distance">Current Distance: %1$.1f cm</string>
+    <string name="usage_time">Usage Time: %1$d minutes</string>
+    <string name="daily_usage">Daily Usage: %1$d minutes</string>
+    <string name="monthly_usage">Monthly Usage: %1$d minutes</string>
+    <string name="settings">settings</string>
+</resources> 

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="notification_priorities">
+        <item>低</item>
+        <item>中</item>
+        <item>高</item>
+        <item>紧急</item>
+    </string-array>
+
+    <string-array name="notification_priority_values">
+        <item>low</item>
+        <item>medium</item>
+        <item>high</item>
+        <item>urgent</item>
+    </string-array>
+</resources> 
